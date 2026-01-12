@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubashree N - Junior Web Designer Portfolio</title>
+    <style>
+         {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            background: rgba(255,255,255,0.95);
+            padding: 60px 20px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+        }
+        
+        h1 {
+            font-size: 3.5em;
+            font-weight: bold;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+            animation: fadeInUp 1s ease;
+        }
+        
+        .subtitle {
+            font-size: 1.5em;
+            color: #666;
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+        
+        .contact {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        
+        .contact a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .contact a:hover {
+            color: #764ba2;
+            transform: translateY(-2px);
+        }
+        
+        section {
+            background: rgba(255,255,255,0.95);
+            margin-bottom: 40px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+            animation: fadeInUp 1s ease both;
+        }
+        
+        section:nth-child(2) { animation-delay: 0.1s; }
+        section:nth-child(3) { animation-delay: 0.2s; }
+        section:nth-child(4) { animation-delay: 0.3s; }
+        section:nth-child(5) { animation-delay: 0.4s; }
+        section:nth-child(6) { animation-delay: 0.5s; }
+        
+        h2 {
+            font-size: 2.2em;
+            color: #333;
+            margin-bottom: 25px;
+            position: relative;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50px;
+            height: 4px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            border-radius: 2px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .skill-tag {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 50px;
+            text-align: center;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            cursor: default;
+        }
+        
+        .skill-tag:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+        
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .project-card {
+            background: #f8f9ff;
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+        }
+        
+        .project-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .project-tech {
+            color: #667eea;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5em; }
+            .contact { flex-direction: column; gap: 15px; }
+            section { padding: 25px; }
+            .project-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>RUBASHREE N</h1>
+            <p class="subtitle">Junior Web Designer</p>
+            <div class="contact">
+                <a href="tel:+91-8825611131">📱 +91-8825611131</a>
+                <a href="mailto:rubanagappan422@email.com">✉️ rubanagappan422@email.com</a>
+                <span>📍 Chennai, Tamil Nadu, India</span>
+            </div>
+        </header>
+
+        <section>
+            <h2>About Me</h2>
+            <p>Detail-oriented Junior Web Designer skilled in <strong>HTML5, CSS3, Bootstrap, and JavaScript</strong>. Recently completed Junior Web Designing course with hands-on projects in responsive web design and UI layouts. Proficient in Figma, Adobe Photoshop, and cross-browser compatibility. Passionate about creating user-friendly, visually appealing websites.</p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-tag">HTML5</div>
+                <div class="skill-tag">CSS3</div>
+                <div class="skill-tag">Bootstrap</div>
+                <div class="skill-tag">JavaScript</div>
+                <div class="skill-tag">Figma</div>
+                <div class="skill-tag">Adobe Photoshop</div>
+                <div class="skill-tag">Adobe Illustrator</div>
+                <div class="skill-tag">Responsive Design</div>
+                <div class="skill-tag">UI/UX Basics</div>
+                <div class="skill-tag">Canva</div>
+                <div class="skill-tag">Basic SEO</div>
+                <div class="skill-tag">Debugging</div>
+                <div class="skill-tag">Quick Learner</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-title">Personal Portfolio Website</div>
+                    <div class="project-tech">HTML5 • CSS3 • Responsive Design</div>
+                    <p>Designed and developed personal portfolio showcasing skills and projects. Implemented fully responsive layout for mobile and desktop compatibility.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-title">Sample Business Website</div>
+                    <div class="project-tech">HTML5 • CSS3 • Bootstrap</div>
+                    <p>Created complete business website with navigation bar, contact forms, and footer. Applied Bootstrap framework for responsive design across devices.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-title">E-Commerce Homepage</div>
+                    <div class="project-tech">HTML5 • CSS3 • UI/UX Design</div>
+                    <p>Designed engaging online shopping homepage focusing on user experience, intuitive navigation, and modern UI structure with vibrant color scheme.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education & Certifications</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+                <div>
+                    <h3 style="color: #667eea; margin-bottom: 10px;">MBA - HR</h3>
+                    <p>Madras University| 2022-2024</p>
+                </div>
+                <div>
+                    <h3 style="color: #667eea; margin-bottom: 10px;">BCA</h3>
+                    <p>Anna Adarsh College For Women | 2019-2022</p>
+                </div>
+                <div>
+                    <h3 style="color: #667eea; margin-bottom: 10px;">Junior Web Designing Course</h3>
+                    <p>MSME<br>Hands-on training in HTML5, CSS3, JavaScript, Bootstrap & UI Design</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="text-align: center;">
+            <h2>Ready to Work Together?</h2>
+            <p style="margin-bottom: 30px; font-size: 1.1em;">Open to full-time Junior Web Designer opportunities. Available for immediate joining.</p>
+            <a href="mailto:yourmail@email.com" class="btn">Get In Touch</a>
+        </section>
+    </div>
+</body>
+</html>
